@@ -35,9 +35,9 @@ csm = "claude_session_manager.cli:main"
 claude-session-manager = "claude_session_manager.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/maxteabag/ClaudeSessionManager"
-Repository = "https://github.com/maxteabag/ClaudeSessionManager"
-Issues = "https://github.com/maxteabag/ClaudeSessionManager/issues"
+Homepage = "https://github.com/Maxteabag/ClaudeSessionManager"
+Repository = "https://github.com/Maxteabag/ClaudeSessionManager"
+Issues = "https://github.com/Maxteabag/ClaudeSessionManager/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["claude_session_manager"]

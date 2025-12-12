@@ -25,7 +25,7 @@ pip install claude-session-manager
 ### From source
 
 ```bash
-git clone https://github.com/maxteabag/ClaudeSessionManager.git
+git clone https://github.com/Maxteabag/ClaudeSessionManager.git
 cd ClaudeSessionManager
 pip install -e .
 ```
