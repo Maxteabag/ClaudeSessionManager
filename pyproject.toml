@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claude-session-manager"
+version = "0.1.0"
+description = "TUI for viewing and resuming Claude Code sessions"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Peter" }
+]
+keywords = ["claude", "anthropic", "cli", "tui", "session", "manager"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "textual>=0.50.0",
+]
+
+[project.scripts]
+csm = "claude_session_manager.cli:main"
+claude-session-manager = "claude_session_manager.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/maxteabag/ClaudeSessionManager"
+Repository = "https://github.com/maxteabag/ClaudeSessionManager"
+Issues = "https://github.com/maxteabag/ClaudeSessionManager/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["claude_session_manager"]
